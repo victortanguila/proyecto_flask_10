@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Contáctanos{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <h1 class="text-center mb-4">Ponte en contacto con nosotros</h1>
+        <p class="text-center text-muted mb-5">
+            Si tienes preguntas, sugerencias o deseas más información sobre este proyecto, 
+            completa el siguiente formulario y te responderemos lo antes posible.
+        </p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electrónico</label>
+                        <input type="email" class="form-control" id="correo" placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <p><strong>Email:</strong> eusebiovictortanguilagrefa@gmail.com</p>
+            <p><strong>Teléfono:</strong> +593 989722818</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

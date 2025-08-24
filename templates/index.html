@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-primary text-white py-5 text-center">
+    <div class="container">
+        <h2 class="mb-3">Bienvenido al internet Rapinet</h2>
+        <p class="lead mb-4">Tu espacio digital rapido y seguro.</p>
+        <a href="{{ url_for('informacion') }}" class="btn btn-light btn-lg me-2">Quienes somos</a>
+        <a href="{{ url_for('contacto') }}" class="btn btn-warning btn-lg">Comunicate con nosotros</a>
+    </div>
+</section>
+
+<!-- Image Section -->
+<section class="py-5 bg-light">
+    <div class="container text-center">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJnEGAIg9RIQTrs2X14rvfk9tQfMGCmU-Eww&s" class="img-fluid rounded shadow">
+    </div>  
+</section>
+
+<!-- Benefits Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Beneficios de este proyecto de Rapinet</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow">
+                    <div class="card-body">
+                        <h3 class="card-title mb-3">Adquisicion</h3>
+                        <p class="card-text">Refuerza conocimientos en desarrollo web y manejo de proyectos tecnológicos con ejemplos prácticos en Rapinet.</p>
+                        <a href="#" class="btn btn-outline-primary">Saber más</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow">
+                    <div class="card-body">
+                        <h3 class="card-title mb-3">Adaptabilidad</h3>
+                        <p class="card-text">Diseño adaptable que puedes modificar y personalizar fácilmente para diferentes necesidades de Rapinet.</p>
+                        <a href="#" class="btn btn-outline-success">Descubrir</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center border-0 shadow">
+                    <div class="card-body">
+                        <h3 class="card-title mb-3">Simulacion Real</h3>
+                        <p class="card-text">Ideal para aprender a desplegar proyectos de Rapinet en plataformas como Render o GitHub Pages.</p>
+                        <a href="#" class="btn btn-outline-danger">Explorar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

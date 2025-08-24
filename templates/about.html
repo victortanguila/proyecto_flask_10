@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Sobre Nosotros{% endblock %}
+
+{% block content %}
+<section class="py-5 bg-light">
+    <div class="container">
+        <h1 class="display-5 text-center mb-4">Quiénes Somos</h1>
+        <p class="text-center fs-5 mb-5">
+            Este proyecto fue desarrollado con el objetivo de practicar Flask y demostrar 
+            cómo usar plantillas dinámicas con Jinja2 de una manera organizada.
+        </p>
+
+        <div class="mb-5">
+            <h2 class="h4 mb-3">Nuestra Visión</h2>
+            <p>Impulsar el aprendizaje de desarrollo web en Python, creando ejemplos prácticos que los estudiantes puedan adaptar a sus propios proyectos.</p>
+            <a href="{{ url_for('contacto') }}" class="btn btn-outline-primary">Contáctanos</a>
+        </div>
+
+        <div class="mb-5">
+            <h2 class="h4 mb-3">Herramientas que utilizamos</h2>
+            <ul class="list-group mb-3">
+                <li class="list-group-item"><strong>Flask:</strong> Framework de desarrollo rápido</li>
+                <li class="list-group-item"><strong>Bootstrap:</strong> Para mejorar el diseño y la maquetación</li>
+                <li class="list-group-item"><strong>Jinja2:</strong> Motor de plantillas dinámicas</li>
+                <li class="list-group-item"><strong>GitHub:</strong> Control de versiones y despliegue</li>
+            </ul>
+            <a href="https://flask.palletsprojects.com/" target="_blank" class="btn btn-success me-2">Explora Flask</a>
+            <a href="https://jinja.palletsprojects.com/" target="_blank" class="btn btn-danger">Conoce Jinja2</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

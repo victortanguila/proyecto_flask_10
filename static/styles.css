@@ -1,0 +1,63 @@
+/* --- Estilos generales --- */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #64abf2; /* color suave de fondo */
+    color: #333;
+}
+
+/* --- Encabezados --- */
+h1, h2, h3 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* --- Secciones --- */
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* --- Botones personalizados --- */
+.btn-primary {
+    background-color: #f8f8f9;
+    border: none;
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-primary:hover, .btn-success:hover {
+    opacity: 0.8;
+}
+
+/* --- Tarjetas de características --- */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* --- Imagen responsiva --- */
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Navbar personalizada --- */
+.navbar-dark .navbar-nav .nav-link {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #343a40;
+    color: #7a8ee0;
+    padding: 20px 0;
+}
